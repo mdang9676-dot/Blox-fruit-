@@ -1,0 +1,23 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/hluuvn/Roblox/refs/heads/main/main.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "đŸ“œW-Azure",
+         Animation = "đŸ‘¨â€đŸ’»By @ken013122"
+         },
+        Key = {
+        KeySystem = true,
+        Title = "đŸ”Key W-Azure",
+        Description = "",
+        KeyLink = "https://link4m.com/QmE3E8dr",
+        Keys = {"w-azure"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "â³Äang load Script...",
+       Incorrectkey = "â›”Key khĂ´ng chĂ­nh xĂ¡c",
+       CopyKeyLink = "đŸ”—ÄĂ£ sao chĂ©p"
+      }
+    }
+  })
+
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/hluuvn/BloxFruit/refs/heads/main/W-Azure.lua")))()
